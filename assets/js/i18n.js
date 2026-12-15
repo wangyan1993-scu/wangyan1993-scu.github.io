@@ -7,8 +7,8 @@
     profile: '基本资料',
     news: '论文动态',
     publications: '发表论文',
-    recruitmentTitle: '博士招生：2027 年秋季入学',
-    recruitmentBody: '现招收 2027 年秋季入学的四川大学博士研究生。欢迎有意申请的同学通过以下邮箱联系我：',
+    recruitmentTitle: '硕博招生：2027 年秋季入学',
+    recruitmentBody: '课题组现招收 2027 年秋季入学的硕士和博士研究生。欢迎有意申请的同学来信咨询：',
     sentenceEnd: '。',
     biography: '王炎，四川大学人工智能学院研究员，博士毕业于四川大学计算机学院，曾任新加坡科技研究局（A*STAR）研究员、高级研究员。',
     research: '主要从事医学图像分析、多模态学习、领域泛化、基础模型及多模态模型幻觉检测研究，应用场景包括皮肤病学、眼科学、乳腺影像、胸片分析等临床医学影像任务。',
@@ -19,10 +19,10 @@
     scholarLink: '[谷歌学术]',
     email: '电子邮箱',
     metricsLabel: '学术指标',
-    metrics: '引用次数 803；h 指数 15；i10 指数 20（截至 2026 年 11 月 20 日）',
+    metrics: '引用次数 833；h 指数 16；i10 指数 20',
     corresponding: '* 表示通讯作者。',
     futureYear: 'Google Scholar 标注为 2027 年，具体发表时间尚待确认。',
-    footer: '© 2026 王炎。最后更新：2026 年 11 月 24 日。',
+    footer: '© 2026 王炎。',
     language: '语言',
     navigation: '主导航',
     newsList: '可滚动的论文动态列表',
@@ -60,7 +60,7 @@
     for (const { element, key, english } of ariaNodes) {
       element.setAttribute('aria-label', isChinese ? (chinese[key] ?? english) : english);
     }
-    const subject = isChinese ? '2027 年秋季博士招生咨询' : 'Fall 2027 PhD Inquiry';
+    const subject = isChinese ? '2027 年秋季硕博招生咨询' : 'Fall 2027 Graduate Admissions Inquiry';
     emailLink.href = 'mailto:wangyan93@scu.edu.cn?subject=' + encodeURIComponent(subject);
     for (const button of buttons) {
       button.setAttribute('aria-pressed', String(button.dataset.language === language));
