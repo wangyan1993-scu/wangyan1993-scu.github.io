@@ -21,7 +21,6 @@
     metricsLabel: '学术指标',
     metrics: '引用次数 833；h 指数 16；i10 指数 20',
     corresponding: '* 表示通讯作者。',
-    futureYear: 'Google Scholar 标注为 2027 年，具体发表时间尚待确认。',
     footer: '© 2026 王炎。',
     language: '语言',
     navigation: '主导航',
